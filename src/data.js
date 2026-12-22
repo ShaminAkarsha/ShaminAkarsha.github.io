@@ -71,7 +71,7 @@ export const projects = [
     title: 'FixMe',
     status: 'May – Aug 2025',
     description:
-      'A platform that connects people with nearby service providers in real time, with separate mobile apps for customers and technicians and a web app for service centers, moderators and admins. An instant matching feature finds the nearest suitable technician for a job, and Google Maps integration tracks their location live.',
+      'A platform that connects people with nearby service providers in real time, with separate mobile apps for customers and technicians and a web app for service centers, moderators and admins. An instant matching feature finds the nearest suitable technician for a job, and Google Maps integration tracks their location live. I led the project team.',
     tags: ['Flutter', 'React', 'Node.js', 'Express', 'Firebase', 'Google Maps'],
     images: ['projects/fixme-1.webp', 'projects/fixme-2.webp'],
     links: [
@@ -83,7 +83,7 @@ export const projects = [
     title: 'Saman Caterers',
     status: 'Aug 2024 – Apr 2025',
     description:
-      'A web solution for a catering company covering orders with custom or pre-set menus, real-time delivery truck tracking and stock management. In a team of four developers, I contributed to the UI and back end for inventory, order placement, management and the admin dashboard.',
+      'A web solution for a catering company covering orders with custom or pre-set menus, real-time delivery truck tracking and stock management. I led the team of four developers and was responsible for all parts of the project, including the UI and back end for inventory, order placement, management and the admin dashboard.',
     tags: ['PHP', 'JavaScript', 'HTML', 'CSS', 'MySQL', 'PayHere', 'Firestore'],
     images: ['projects/saman-1.webp', 'projects/saman-2.webp', 'projects/saman-3.webp'],
     links: [],
@@ -101,7 +101,7 @@ export const projects = [
     title: 'TripYaman',
     status: 'Jun – Aug 2024',
     description:
-      'A platform that connects travelers with guides. As part of a three-member team, I contributed to the admin portal, travel package requests and payments, and package listing and management.',
+      'A platform that connects travelers with guides. I led the three-member team and contributed to the admin portal, travel package requests and payments, and package listing and management.',
     tags: ['MongoDB', 'Express', 'React', 'Node.js'],
     links: [],
   },
