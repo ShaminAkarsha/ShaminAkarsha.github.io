@@ -16,7 +16,7 @@ export const profile = {
   photo: '',
   links: [
     { label: 'GitHub', url: 'https://github.com/ShaminAkarsha' },
-    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/your-profile' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/akarsha-shamin-84a824218/' },
     { label: 'Google Scholar', url: 'https://scholar.google.com/' },
   ],
 };
@@ -48,34 +48,51 @@ export const about = {
 // status: 'Current' marks ongoing work; anything else is shown as-is.
 export const projects = [
   {
-    title: 'Project One',
+    title: 'Passkey Migration Security Research',
     status: 'Current',
-    description: 'A short, one or two sentence summary of what this project does and why it matters.',
-    tags: ['Python', 'PyTorch', 'FastAPI'],
-    links: [
-      { label: 'Code', url: 'https://github.com/ShaminAkarsha' },
-      { label: 'Demo', url: '#' },
-    ],
+    description:
+      'Final year research analysing the security and privacy of moving passkeys between providers with the FIDO Credential Exchange Protocol. I built a PASTA and STRIDE threat model of the full export, transfer and import flow, identifying 26 threats (9 high severity). I am now developing a CXP/CXF testbed and an attack harness that simulates replay, tampering and man-in-the-middle attacks to see which threats are exploitable and which mitigations work.',
+    tags: ['TypeScript', 'OWASP Threat Dragon', 'Passkeys', 'Authentication'],
+    links: [],
   },
   {
-    title: 'Project Two',
-    status: 'Current',
-    description: 'Describe the problem, your approach and the result. Numbers help, e.g. “cut latency by 40%”.',
-    tags: ['React', 'Node.js', 'PostgreSQL'],
-    links: [{ label: 'Code', url: 'https://github.com/ShaminAkarsha' }],
+    title: 'ETickets',
+    status: 'Mar – Apr 2026',
+    description:
+      'A web application to manage, distribute and verify event tickets for the Rotaract Club. It supports multiple events, lets designated users register participants, and generates tickets with unique QR-based IDs. Tickets are delivered automatically over WhatsApp with predefined captions and QR codes.',
+    tags: ['MongoDB', 'Express', 'React', 'Node.js', 'Azure DevOps'],
+    links: [],
   },
   {
-    title: 'Project Three',
-    status: '2025',
-    description: 'A past project you are proud of. Mention your role if it was a team effort.',
-    tags: ['C++', 'OpenGL'],
-    links: [{ label: 'Code', url: 'https://github.com/ShaminAkarsha' }],
+    title: 'FixMe',
+    status: 'May – Aug 2025',
+    description:
+      'A platform that connects people with nearby service providers in real time, with separate mobile apps for customers and technicians and a web app for service centers, moderators and admins. An instant matching feature finds the nearest suitable technician for a job, and Google Maps integration tracks their location live.',
+    tags: ['Flutter', 'React', 'Node.js', 'Express', 'Firebase', 'Google Maps'],
+    links: [],
   },
   {
-    title: 'Project Four',
-    status: '2024',
-    description: 'Another highlight, such as a hackathon build, a course project or an open source contribution.',
-    tags: ['Java', 'Android'],
+    title: 'Saman Caterers',
+    status: 'Aug 2024 – Apr 2025',
+    description:
+      'A web solution for a catering company covering orders with custom or pre-set menus, real-time delivery truck tracking and stock management. In a team of four developers, I contributed to the UI and back end for inventory, order placement, management and the admin dashboard.',
+    tags: ['PHP', 'JavaScript', 'HTML', 'CSS', 'MySQL', 'PayHere', 'Firestore'],
+    links: [],
+  },
+  {
+    title: 'Wish2Share',
+    status: 'Oct 2024',
+    description:
+      'An affiliate marketing web application for creating personalized wish lists and organizing events such as birthdays, anniversaries and holidays. I designed and built the UI, including the homepage, and integrated the Amazon Product Advertising API so users can search for products and add them straight to their lists.',
+    tags: ['React', 'Firebase', 'Amazon PAPI'],
+    links: [],
+  },
+  {
+    title: 'TripYaman',
+    status: 'Jun – Aug 2024',
+    description:
+      'A platform that connects travelers with guides. As part of a three-member team, I contributed to the admin portal, travel package requests and payments, and package listing and management.',
+    tags: ['MongoDB', 'Express', 'React', 'Node.js'],
     links: [],
   },
 ];
