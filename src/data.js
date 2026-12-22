@@ -34,8 +34,11 @@ export const about = {
     'Cloud Computing',
   ],
   education: [
-    { degree: 'M.Sc. in Computer Science', school: 'Your University', period: '2025 – Present', note: 'Focus: Machine Learning' },
-    { degree: 'B.Sc. in Computer Science', school: 'Your University', period: '2021 – 2025', note: 'First Class Honours' },
+    { degree: 'BSc (Hons) in Computer Science', school: 'University of Colombo School of Computing', period: 'Feb 2023 – 2026', note: '' },
+    { degree: 'BCS Professional Diploma in ICT', school: 'BCS Sri Lanka Region', period: '2021 – 2024', note: 'Completed all three levels: Certificate, Diploma and PGD' },
+    { degree: 'GCE A/Ls, Mathematics and ICT', school: 'D. S. Senanayake College', period: 'Feb 2020 – Feb 2022', note: '3 As in all main subjects' },
+    { degree: 'Diploma in English Language and Literature', school: 'National Institute of Business Management (NIBM)', period: 'Started Mar 2022', note: 'Completed' },
+    { degree: 'Diploma in IT (International), DiTEC', school: 'ESOFT Metro Campus', period: 'Aug 2019', note: 'Final project: a basic stock management application' },
   ],
   skills: {
     Languages: ['Python', 'TypeScript', 'Java', 'C++', 'SQL'],
@@ -98,20 +101,11 @@ export const projects = [
 
 export const research = [
   {
-    title: 'Title of Your Paper or Research Project',
-    venue: 'Conference / Journal / Thesis, 2026',
-    authors: 'Akarsha, Co-Author, Supervisor',
-    summary: 'Two or three sentences on the research question, the method and the key finding.',
-    links: [
-      { label: 'Paper', url: '#' },
-      { label: 'Code', url: '#' },
-    ],
-  },
-  {
-    title: 'Ongoing Research Topic',
-    venue: 'In progress, Your Lab',
-    authors: 'Supervised by Prof. Name',
-    summary: 'What you are currently investigating and what you hope to show.',
+    title: 'Passkey Migration Security Research',
+    venue: 'Final year research, Feb 2026 – Present',
+    authors: 'Akarsha Shamin',
+    summary:
+      'A security and privacy analysis of cross-provider passkey migration using the FIDO Credential Exchange Protocol. A PASTA threat model, with STRIDE applied to each data flow, covers the full export, transfer and import flow and identifies 26 threats (9 high severity) and their root causes. A proof-of-concept CXP/CXF testbed with spec-minimal and hardened profiles is in development, with an attack harness to test which threats can be exploited and which mitigations work.',
     links: [],
   },
 ];
