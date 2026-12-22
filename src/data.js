@@ -34,8 +34,8 @@ export const about = {
     'Cloud Computing',
   ],
   education: [
-    { degree: 'BSc (Hons) in Computer Science', school: 'University of Colombo School of Computing', period: 'Feb 2023 – 2026', note: '' },
-    { degree: 'BCS Professional Diploma in ICT', school: 'BCS Sri Lanka Region', period: '2021 – 2024', note: 'Completed all three levels: Certificate, Diploma and PGD' },
+    { degree: 'BSc (Hons) in Computer Science', school: 'University of Colombo School of Computing', period: '2022 – 2027', note: '' },
+    { degree: 'BCS Professional Diploma in ICT', school: 'BCS Sri Lanka Region', period: '2020 – 2026', note: 'Completed all three levels: Certificate, Diploma and PGD' },
     { degree: 'GCE A/Ls, Mathematics and ICT', school: 'D. S. Senanayake College', period: 'Feb 2020 – Feb 2022', note: '3 As in all main subjects' },
     { degree: 'Diploma in English Language and Literature', school: 'National Institute of Business Management (NIBM)', period: 'Started Mar 2022', note: 'Completed' },
     { degree: 'Diploma in IT (International), DiTEC', school: 'ESOFT Metro Campus', period: 'Aug 2019', note: 'Final project: a basic stock management application' },
