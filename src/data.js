@@ -111,8 +111,10 @@ export const research = [
 ];
 
 export const achievements = [
-  { year: '2026', title: 'Graduate Research Scholarship', detail: 'Awarded by Your University for research excellence.' },
-  { year: '2025', title: "Dean's List", detail: 'Top 5% of the graduating class.' },
-  { year: '2025', title: 'Hackathon Winner', detail: 'First place at Example Hackathon among 80 teams.' },
-  { year: '2024', title: 'Teaching Assistant', detail: 'Data Structures and Algorithms, 120 students.' },
+  { year: '2026', title: 'Computer Vision and Image Processing', detail: 'Certification course, IBM.' },
+  { year: '2025', title: 'Back-End Development with .NET', detail: 'Certification course, Microsoft.' },
+  { year: '2nd year', title: 'Director’s List', detail: 'Selected in both the 1st and 2nd semesters of 2nd year, University of Colombo School of Computing (UCSC).' },
+  { year: 'CTF', title: '4th place, Cybershield 2.0', detail: 'Capture the Flag cybersecurity competition.' },
+  { year: '2021', title: 'Best Performing Student in Common Stream', detail: 'Awarded at the D. S. Senanayake College Annual Prize Giving 2021.' },
+  { year: '2020', title: '3 As at GCE A/Ls', detail: 'Mathematics with ICT, D. S. Senanayake College. Z-Score: 2.29.' },
 ];
