@@ -22,16 +22,17 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    'I am a graduate student in Computer Science focused on building reliable, efficient and useful software. My work sits where research meets engineering: turning ideas from papers into systems people can actually use.',
-    'Outside of coursework I enjoy contributing to open source, mentoring juniors and writing about what I learn.',
+    'I am a Computer Science student at the University of Colombo School of Computing, working towards a career in Artificial Intelligence and software engineering. I enjoy solving problems, and I am especially interested in applying AI and machine learning to real-world ones.',
+    'As a Software Engineering Intern at Creative Software, I worked on BookNordics, a SaaS travel booking platform, where I helped build an itinerary builder, a discount management module and a multi-agent AI chatbot for travel planning. Before that, I developed the complete React frontend for Siyal WebScraper as a contract developer.',
+    'My final year research looks at the security of moving passkeys between providers. Outside my studies, I am Assistant Secretary of the Rotaract Club of UCSC (2025/26), where I have chaired several projects.',
   ],
   interests: [
+    'Artificial Intelligence',
     'Machine Learning',
+    'Software Engineering',
+    'Cybersecurity',
     'Computer Vision',
-    'Distributed Systems',
-    'Natural Language Processing',
-    'Human-Computer Interaction',
-    'Cloud Computing',
+    'Full-Stack Development',
   ],
   education: [
     { degree: 'BSc (Hons) in Computer Science', school: 'University of Colombo School of Computing', period: '2022 – 2027', note: '' },
@@ -41,9 +42,11 @@ export const about = {
     { degree: 'Diploma in IT (International), DiTEC', school: 'ESOFT Metro Campus', period: 'Aug 2019', note: 'Final project: a basic stock management application' },
   ],
   skills: {
-    Languages: ['Python', 'TypeScript', 'Java', 'C++', 'SQL'],
-    'ML & Data': ['PyTorch', 'scikit-learn', 'Pandas', 'OpenCV'],
-    'Web & Cloud': ['React', 'Node.js', 'Docker', 'Azure', 'Git'],
+    Languages: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C', 'PHP', 'SQL'],
+    Frameworks: ['React', 'Express', '.NET', 'Flutter', 'Bootstrap', 'LangChain'],
+    Databases: ['MySQL', 'PostgreSQL', 'MongoDB', 'Firebase'],
+    'Tools & Design': ['Git', 'VS Code', 'Android Studio', 'IntelliJ', 'Postman', 'Insomnia', 'Copilot', 'Figma', 'Canva'],
+    'Soft skills': ['Leadership', 'Critical Thinking', 'Teamwork', 'Creativity', 'Effective Communication'],
   },
 };
 
