@@ -17,7 +17,6 @@ export const profile = {
   links: [
     { label: 'GitHub', url: 'https://github.com/ShaminAkarsha' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/akarsha-shamin-84a824218/' },
-    { label: 'Google Scholar', url: 'https://scholar.google.com/' },
   ],
 };
 
