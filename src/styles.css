@@ -587,72 +587,128 @@ p {
   background: rgba(110, 231, 183, 0.08);
 }
 
-/* Project screenshots */
-.gallery {
-  margin-bottom: 20px;
+/* Project images: a small stack in the card's corner that opens a carousel */
+.project-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
 }
-.gallery-cover {
+.project-meta {
+  flex: 1;
+  min-width: 0;
+}
+.gallery {
+  flex: none;
+}
+.stack {
   display: block;
   position: relative;
-  width: 100%;
+  width: 148px;
+  height: 80px;
   padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--bg);
-  cursor: zoom-in;
+  border: 0;
+  background: none;
+  cursor: pointer;
 }
-.gallery-cover img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
+.stack img {
+  position: absolute;
+  top: 0;
+  left: 18px;
+  width: 112px;
+  height: 80px;
   object-fit: cover;
   object-position: top;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s ease;
 }
-.gallery-count {
-  position: absolute;
-  right: 10px;
-  bottom: 10px;
-  padding: 3px 10px;
-  border-radius: 999px;
-  font-family: var(--mono);
-  font-size: 0.75rem;
-  color: #fff;
-  background: rgba(7, 11, 20, 0.8);
+.stack img:nth-child(1) {
+  z-index: 2;
 }
-.lightbox {
+.stack img:nth-child(2) {
+  transform: translateX(24px) scale(0.82);
+  filter: brightness(0.55);
+}
+.stack img:nth-child(3) {
+  transform: translateX(-24px) scale(0.82);
+  filter: brightness(0.55);
+}
+.stack:hover img:nth-child(1) {
+  transform: translateY(-3px);
+}
+.stack:hover img:nth-child(2) {
+  transform: translateX(29px) scale(0.84);
+}
+.stack:hover img:nth-child(3) {
+  transform: translateX(-29px) scale(0.84);
+}
+/* With nothing peeking out on the right, line the front image up with the card's edge. */
+.stack--1 {
+  width: 112px;
+}
+.stack--1 img {
+  left: 0;
+}
+.stack--2 {
+  width: 130px;
+}
+.stack--2 img {
+  left: 0;
+}
+.carousel {
   width: 100vw;
   height: 100dvh;
   max-width: none;
   max-height: none;
   margin: 0;
-  padding: 64px 16px;
+  padding: 0;
   border: 0;
+  overflow: hidden;
   color: var(--text);
   background: rgba(7, 11, 20, 0.95);
 }
-.lightbox[open] {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 18px;
+.carousel::backdrop {
+  background: transparent;
 }
-.lightbox img {
-  max-width: 100%;
-  min-height: 0;
-  max-height: 100%;
-  object-fit: contain;
-  border-radius: 10px;
+.carousel-stage {
+  position: absolute;
+  inset: 0;
+  touch-action: pan-y;
+  user-select: none;
 }
-.lightbox-bar {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  font-family: var(--mono);
+.carousel-stage img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: min(76vw, 1100px);
+  max-height: 74dvh;
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+  transition: transform 0.4s ease, filter 0.4s ease, opacity 0.4s ease;
 }
-.lightbox button {
-  min-width: 44px;
+.carousel-stage .is-front {
+  z-index: 2;
+  transform: translate(-50%, -50%);
+}
+.carousel-stage .is-side {
+  z-index: 1;
+  transform: translate(calc(-50% + var(--offset) * 20%), -50%) scale(0.82);
+  filter: brightness(0.4);
+  cursor: pointer;
+}
+.carousel-stage .is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.7);
+}
+.carousel-close {
+  position: absolute;
+  z-index: 3;
+  top: 14px;
+  right: 16px;
+  width: 44px;
   height: 44px;
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -661,10 +717,33 @@ p {
   font-size: 1.1rem;
   cursor: pointer;
 }
-.lightbox-close {
+.carousel-dots {
   position: absolute;
-  top: 12px;
-  right: 16px;
+  z-index: 3;
+  bottom: 18px;
+  left: 50%;
+  display: flex;
+  transform: translateX(-50%);
+}
+.carousel-dots button {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.carousel-dots button::before {
+  content: '';
+  display: block;
+  width: 10px;
+  height: 10px;
+  margin: auto;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.35);
+}
+.carousel-dots .is-active::before {
+  background: var(--accent-2);
 }
 
 /* Research */
