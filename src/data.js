@@ -111,10 +111,7 @@ export const research = [
 ];
 
 export const achievements = [
-  { year: '2026', title: 'Computer Vision and Image Processing', detail: 'Certification course, IBM.' },
-  { year: '2025', title: 'Back-End Development with .NET', detail: 'Certification course, Microsoft.' },
   { year: '2nd year', title: 'Director’s List', detail: 'Selected in both the 1st and 2nd semesters of 2nd year, University of Colombo School of Computing (UCSC).' },
   { year: 'CTF', title: '4th place, Cybershield 2.0', detail: 'Capture the Flag cybersecurity competition.' },
   { year: '2021', title: 'Best Performing Student in Common Stream', detail: 'Awarded at the D. S. Senanayake College Annual Prize Giving 2021.' },
-  { year: '2020', title: '3 As at GCE A/Ls', detail: 'Mathematics with ICT, D. S. Senanayake College. Z-Score: 2.29.' },
 ];
