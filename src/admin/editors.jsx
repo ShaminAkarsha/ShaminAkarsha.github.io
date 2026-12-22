@@ -77,7 +77,7 @@ export function ProjectsEditor({ value, onChange }) {
     <ListEditor
       items={value}
       onChange={onChange}
-      blank={{ title: '', status: 'Current', description: '', tags: [], links: [] }}
+      blank={{ title: '', status: 'Current', description: '', tags: [], images: [], links: [] }}
       addLabel="Add project"
       itemTitle={(p) => p.title}
       renderItem={(p, s) => (
@@ -88,6 +88,12 @@ export function ProjectsEditor({ value, onChange }) {
           </div>
           <TextArea label="Description" value={p.description} onChange={(v) => s({ ...p, description: v })} />
           <TagsField label="Tags" value={p.tags} onChange={(v) => s({ ...p, tags: v })} />
+          <TagsField
+            label="Images"
+            hint="File names in /public (e.g. projects/fixme-1.webp) or full image URLs, separated by commas. The first is the cover."
+            value={p.images}
+            onChange={(v) => s({ ...p, images: v })}
+          />
           <LinksEditor value={p.links} onChange={(v) => s({ ...p, links: v })} />
         </>
       )}

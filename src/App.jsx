@@ -1,6 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { ContentProvider, useContent } from './content.jsx';
 import { Reveal, TiltCard, SectionHeading, LinkRow } from './components/ui.jsx';
+import { Gallery } from './components/Gallery.jsx';
 
 // Loaded separately so the text appears instantly while the 3D code downloads.
 const HeroScene = lazy(() => import('./components/HeroScene.jsx'));
@@ -230,6 +231,7 @@ function Projects() {
                     <span className={`status ${p.status === 'Current' ? 'status--live' : ''}`}>{p.status}</span>
                   )}
                 </div>
+                <Gallery images={p.images} title={p.title} />
                 <h3>{p.title}</h3>
                 <p>{p.description}</p>
                 <div className="tags">

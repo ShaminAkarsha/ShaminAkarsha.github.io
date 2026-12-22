@@ -48,6 +48,7 @@ export const about = {
 };
 
 // status: 'Current' marks ongoing work; anything else is shown as-is.
+// images: files in /public (or full URLs); the first one is the cover.
 export const projects = [
   {
     title: 'Passkey Migration Security Research',
@@ -63,6 +64,7 @@ export const projects = [
     description:
       'A web application to manage, distribute and verify event tickets for the Rotaract Club. It supports multiple events, lets designated users register participants, and generates tickets with unique QR-based IDs. Tickets are delivered automatically over WhatsApp with predefined captions and QR codes.',
     tags: ['MongoDB', 'Express', 'React', 'Node.js', 'Azure DevOps'],
+    images: ['projects/etickets-1.webp', 'projects/etickets-2.webp'],
     links: [],
   },
   {
@@ -71,7 +73,11 @@ export const projects = [
     description:
       'A platform that connects people with nearby service providers in real time, with separate mobile apps for customers and technicians and a web app for service centers, moderators and admins. An instant matching feature finds the nearest suitable technician for a job, and Google Maps integration tracks their location live.',
     tags: ['Flutter', 'React', 'Node.js', 'Express', 'Firebase', 'Google Maps'],
-    links: [],
+    images: ['projects/fixme-1.webp', 'projects/fixme-2.webp'],
+    links: [
+      { label: 'Demo video', url: 'https://youtu.be/F_koC8zo41I' },
+      { label: 'User manual', url: 'fixme-user-manual.pdf' },
+    ],
   },
   {
     title: 'Saman Caterers',
@@ -79,6 +85,7 @@ export const projects = [
     description:
       'A web solution for a catering company covering orders with custom or pre-set menus, real-time delivery truck tracking and stock management. In a team of four developers, I contributed to the UI and back end for inventory, order placement, management and the admin dashboard.',
     tags: ['PHP', 'JavaScript', 'HTML', 'CSS', 'MySQL', 'PayHere', 'Firestore'],
+    images: ['projects/saman-1.webp', 'projects/saman-2.webp', 'projects/saman-3.webp'],
     links: [],
   },
   {
@@ -87,6 +94,7 @@ export const projects = [
     description:
       'An affiliate marketing web application for creating personalized wish lists and organizing events such as birthdays, anniversaries and holidays. I designed and built the UI, including the homepage, and integrated the Amazon Product Advertising API so users can search for products and add them straight to their lists.',
     tags: ['React', 'Firebase', 'Amazon PAPI'],
+    images: ['projects/wish2share-1.webp'],
     links: [],
   },
   {
