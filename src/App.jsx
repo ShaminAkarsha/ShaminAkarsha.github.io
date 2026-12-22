@@ -231,17 +231,21 @@ function Projects() {
                     <span className={`status ${p.status === 'Current' ? 'status--live' : ''}`}>{p.status}</span>
                   )}
                 </div>
-                <Gallery images={p.images} title={p.title} />
                 <h3>{p.title}</h3>
                 <p>{p.description}</p>
-                <div className="tags">
-                  {p.tags?.map((t) => (
-                    <span key={t} className="tag">
-                      {t}
-                    </span>
-                  ))}
+                <div className="project-foot">
+                  <div className="project-meta">
+                    <div className="tags">
+                      {p.tags?.map((t) => (
+                        <span key={t} className="tag">
+                          {t}
+                        </span>
+                      ))}
+                    </div>
+                    <LinkRow links={p.links} />
+                  </div>
+                  <Gallery images={p.images} title={p.title} />
                 </div>
-                <LinkRow links={p.links} />
               </TiltCard>
             </Reveal>
           ))}
