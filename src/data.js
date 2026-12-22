@@ -8,7 +8,7 @@ export const profile = {
   name: 'Akarsha',
   role: 'Computer Science Graduate Student',
   tagline: 'I build intelligent systems and explore how machines learn, reason and see.',
-  location: 'Your City, Country',
+  location: '',
   email: 'shaminakarsha@gmail.com',
   // Put a PDF named resume.pdf in the /public folder, or change this to a full URL.
   resumeUrl: 'resume.pdf',
